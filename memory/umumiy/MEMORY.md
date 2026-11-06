@@ -33,7 +33,7 @@ Barcha proyektlarga. Bir yozuv bir qator, nom mavzuni aytadi.
 - `feedback_sonar-tavsiya-semantika.md` - Sonar tavsiyasi xulqni o'zgartiradi
 - `feedback_profil-ajratish-tuzoqlari.md` - base nomi, origin lookup, oddiy jar exclude
 - `feedback_worktree-stash-umumiy.md` - stash worktree lar orasida umumiy
-- `feedback_guruh-commitsiz-birlashtirish.md` - commitsiz daraxtga patch va merge-file
+- `feedback_guruh-commitsiz-birlashtirish.md` - commitsiz daraxtga patch, merge-file, dev ni worktree ga merge + ff-only
 - `feedback_liquibase-runalways-pending.md` - runAlways har yurishda pending
 - `feedback_entitymanager-flush-tarjima.md` - servisda flush 409 o'rniga 500
 - `feedback_manba-kochganda-backfill.md` - hosila ustun: backfill va DROP darvozasi
