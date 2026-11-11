@@ -39,3 +39,4 @@ Barcha proyektlarga. Bir yozuv bir qator, nom mavzuni aytadi.
 - `feedback_manba-kochganda-backfill.md` - hosila ustun: backfill va DROP darvozasi
 - `feedback_otish-guardi-yagona-yozuvchi.md` - guard maqsad holatning yagona yozuvchisini yopadi
 - `feedback_karta-umumiy-qoidaga-zid.md` - karta umumiy qoida va feedback ga zid
+- `feedback_yangi-servis-kontekst-smoke.md` - client paketi skanerga tushadi, unit yashil start yiqilishini yashiradi
